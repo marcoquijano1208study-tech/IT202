@@ -1,0 +1,40 @@
+body {
+    background-color: rgb(150, 137, 137);
+    margin: 0;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+
+.mynfo {
+   border: double 10px white;
+   padding: 25px;
+   border-radius: 30px;
+   width: 60%;
+   max-width: 700px;
+   margin: 40px auto;
+   background-color: rgba(255, 255, 255, 0.2);
+   backdrop-filter: blur(5px);
+   text-align: center;
+}
+
+
+.mynfo img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    float: none;
+    border-radius: 50%;
+    margin-bottom: 15px;
+    border: 4px solid white;
+}
+
+
+.content {
+    width: 60%;
+    margin: 20px auto;
+    padding: 20px;
+    background: rgb(255, 255, 255);
+    border-radius: 15px;
+    font-size: 18px;
+    text-align: center;
+}

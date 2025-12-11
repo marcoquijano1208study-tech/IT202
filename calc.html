@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <link rel="stylesheet" href="calc.css">
+    
+</head>
+<body>
+    <div class="calculator"> 
+        <input type="text" id="display" disabled placeholder="00"> 
+        <div class="keys"> 
+            <button class="lagay" onclick="clearDisplay()">C</button>
+            <button class="lagay" onclick="deleteChar()">DEL</button>
+            <button class="lagay" onclick="appendToDisplay('%')">%</button>
+            <button class="lagay" onclick="appendValue('/')">/</button>
+            
+            
+
+            <button class="lagay" onclick="appendToDisplay('7')">7</button>
+            <button  class="lagay" onclick="appendToDisplay('8')">8</button>
+            <button class="lagay" onclick="appendToDisplay('9')">9</button>
+            <button class="lagay" onclick="appendToDisplay('*')">x</button>
+
+            <button class="lagay" onclick="appendToDisplay('4')">4</button>
+            <button class="lagay" onclick="appendToDisplay('5')">5</button>
+            <button class="lagay" onclick="appendToDisplay('6')">6</button>
+            <button class="lagay" onclick="appendToDisplay('-')">-</button>
+
+            <button class="lagay" onclick="appendToDisplay('1')">1</button>
+            <button class="lagay" onclick="appendToDisplay('2')">2</button>
+            <button class="lagay" onclick="appendToDisplay('3')">3</button>
+            <button class="lagay" onclick="appendToDisplay('+')">+</button>
+
+            <button class="lagay" onclick="appendToDisplay('0')">0</button>
+            <button class="lagay" onclick="appendToDisplay('-')">-</button>
+            <button class="lagay" onclick="appendToDisplay('00')">00</button>
+            <button class="lagay" onclick="appendToDisplay('.')">.</button>
+            <button class="lagay mo" onclick="calculate()">=</button>
+            
+
+
+
+
+        </div>
+
+    </div>
+    <script src="command.js"></script>
+</body>
+</html>

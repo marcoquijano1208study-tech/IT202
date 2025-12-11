@@ -1,0 +1,21 @@
+body{
+    background-image: url(blue.jpeg);
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    margin-top: 17%;
+    margin-bottom: 17%;
+ 
+}
+.Logform{
+    border-style: solid;
+    border-radius: 15px;
+    border-width: 5px;
+    text-align: center;
+    justify-content: center;
+    padding: 150px;
+    background-image: url(okemi.jpg) ;
+    background-position: center;
+ 
+
+}
